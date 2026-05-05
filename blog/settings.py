@@ -27,6 +27,10 @@ DEBUG = False
 
 ALLOWED_HOSTS = ['*']
 
+CSRF_TRUSTED_ORIGINS = [
+    "https://django-blogproject-1.onrender.com",
+]
+
 # Application definition
 
 INSTALLED_APPS = [
